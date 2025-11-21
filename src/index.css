@@ -1,0 +1,38 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 20px;
+  background: #eef5ff;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.search {
+  display: block;
+  margin: 0 auto 20px;
+  padding: 10px;
+  width: 50%;
+  border-radius: 6px;
+  border: 1px solid #777;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 columns */
+  gap: 15px;
+}
+
+
+.user-card {
+  padding: 15px;
+  border-radius: 10px;
+  background: white;
+  box-shadow: 0 3px 7px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.user-card:hover {
+  transform: scale(1.03);
+}
